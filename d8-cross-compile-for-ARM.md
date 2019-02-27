@@ -14,6 +14,8 @@ $ cat args.gn
 is_debug = false
 target_cpu = "arm"
 v8_target_cpu = "arm"
+is_component_build = false
+v8_use_snapshot = false
 use_sysroot = false
 use_custom_libcxx = false
 is_clang = false
